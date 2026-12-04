@@ -1,192 +1,314 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Şevval | Cinematic 3D Experience</title>
-  <link rel="icon" type="image/png" href="İznik Desenli Seramik Kedi.png">
+
+  <link rel="icon" type="image/png" href="cat.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
-  <!-- Three.js from jsDelivr CDN -->
+
   <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-  <!-- GSAP 3 and ScrollTrigger from jsDelivr CDN -->
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 </head>
+
 <body>
 
-  <!-- Custom Smooth Glow Cursor -->
   <div class="cursor-glow" id="cursorGlow"></div>
   <div class="cursor-dot" id="cursorDot"></div>
 
-  <!-- Three.js 3D Background Canvas -->
   <canvas id="webgl-canvas"></canvas>
 
-  <!-- Top Fixed Navigation Menu -->
   <nav class="nav-bar">
     <div class="nav-container">
       <a href="#cover" class="nav-logo">
         <span class="logo-symbol">❖</span>
         <span>Şevval</span>
       </a>
+
       <ul class="nav-links">
         <li><a href="#cover" class="nav-link-item">Cover</a></li>
         <li><a href="#about" class="nav-link-item">About</a></li>
         <li><a href="#interests" class="nav-link-item">Interests</a></li>
-        <li id="nav-contact-item"><a href="#contact" class="nav-link-item nav-btn-highlight">Contact</a></li>
+        <li id="nav-contact-item">
+          <a href="#contact" class="nav-link-item nav-btn-highlight">Contact</a>
+        </li>
       </ul>
     </div>
   </nav>
 
   <main>
-    <!-- 1. Cover Section (100vh Fullscreen Cinematic Hero) -->
+
+    <!-- COVER SECTION -->
     <section id="cover" class="fullscreen-section cover-section">
+
       <div class="cover-bg-wrap">
-        <img src="iznik-cat-bosphorus-istanbul.jpg" alt="A cat decorated in traditional Iznik floral patterns sits on a terrace overlooking the Istanbul Bosphorus, Galata Tower, and Sultanahmet, beside Turkish coffee and breakfast" class="cover-bg-img">
+        <img src="hero.png"
+          alt="Iznik inspired Istanbul Bosphorus scene"
+          class="cover-bg-img">
+
         <div class="cover-vignette"></div>
       </div>
+
       <div class="cover-content">
+
         <div class="hero-badge">
           <span class="badge-dot"></span>
           <span>Ottoman Iznik Heritage &bull; 3D Universe</span>
         </div>
+
         <h1 class="hero-title">
           <span class="title-glow">Şevval</span>
         </h1>
-        <p class="hero-intro">Welcome to my personal universe where timeless Ottoman Iznik aesthetics blend with modern living, creative discovery, and feline companionship.</p>
+
+        <p class="hero-intro">
+          Welcome to my personal universe where timeless Ottoman Iznik aesthetics blend with modern living, creative discovery, and feline companionship.
+        </p>
+
         <div class="hero-actions">
           <a href="#about" class="btn-primary-3d">
             <span>Explore Journey</span>
             <span class="btn-arrow">&rarr;</span>
           </a>
         </div>
+
         <div class="scroll-indicator">
           <span>Scroll to explore</span>
           <div class="scroll-mouse">
             <div class="mouse-wheel"></div>
           </div>
         </div>
+
       </div>
     </section>
 
-    <!-- 2. About Me Section (100vh 3D Stage) -->
+
+    <!-- ABOUT ME SECTION -->
     <section id="about" class="fullscreen-section about-section">
+
       <div class="section-container about-grid">
+
         <div class="about-image-wrap stage-3d">
           <div class="halo-glow"></div>
           <div class="pedestal-3d"></div>
-          <img src="İznik Desenli Seramik Kedi.png" alt="An elegant white ceramic cat sculpture painted with intricate blue Iznik tile patterns and floral scrollwork" class="mascot-img-3d">
-          <div class="stage-tag"><span>Mascot &bull; Ceramic Cat</span></div>
+
+          <img src="cat.png"
+            alt="Iznik ceramic cat sculpture"
+            class="mascot-img-3d">
+
+          <div class="stage-tag">
+            <span>Mascot &bull; Ceramic Cat</span>
+          </div>
         </div>
+
         <div class="about-content">
+
           <span class="section-eyebrow">Identity & Aesthetics</span>
+
           <h2 class="section-heading">About Me</h2>
+
           <div class="about-text-block glass-card-3d">
-            <p id="about-sentence-1">I am Şevval, an enthusiastic creator inspired by cultural aesthetics, historical artistry, and serene everyday moments.</p>
-            <p id="about-sentence-2">With a passion for thoughtful design and curiosity, I love exploring the timeless beauty of Iznik ceramic art alongside my favorite feline mascot.</p>
-            <p id="about-sentence-3">Whether sipping a freshly brewed beverage or discovering new horizons, I strive to bring warmth, harmony, and imagination to everything I do.</p>
+
+            <p id="about-sentence-1">
+              I am Şevval, an enthusiastic creator inspired by cultural aesthetics, historical artistry, and serene everyday moments.
+            </p>
+
+            <p id="about-sentence-2">
+              With a passion for thoughtful design and curiosity, I love exploring the timeless beauty of Iznik ceramic art alongside my favorite feline mascot.
+            </p>
+
+            <p id="about-sentence-3">
+              Whether sipping a freshly brewed beverage or discovering new horizons, I strive to bring warmth, harmony, and imagination to everything I do.
+            </p>
+
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. My Interests Section (100vh 3D Gallery Stage) -->
+
+    <!-- MY INTERESTS SECTION -->
     <section id="interests" class="fullscreen-section interests-section">
+
       <div class="section-container interests-container">
+
         <span class="section-eyebrow centered">Passions & Life</span>
+
         <h2 class="section-heading centered">My Interests</h2>
+
         <div class="cards-grid-3d">
-          
-          <!-- Card 1: Food -->
+
+
+          <!-- CARD 1: FOOD -->
           <article class="interest-card-3d" data-card="food">
+
             <div class="card-inner-3d">
               <div class="card-border-glow"></div>
+
               <div class="card-img-wrap">
-                <img src="İznik Çinisinde Dolma Keşfi.png" alt="Hand-painted ceramic Iznik porcelain plate with traditional floral designs carrying traditional stuffed grape leaves dolma" class="card-img">
+                <img src="dolma.png"
+                  alt="Traditional dolma on Iznik ceramic plate"
+                  class="card-img">
+
                 <div class="card-shine"></div>
               </div>
+
               <div class="card-info">
+
                 <div class="card-meta">
                   <span class="card-index">01</span>
                   <span class="card-category">Gastronomy</span>
                 </div>
+
                 <h3 class="card-title">Food</h3>
+
               </div>
             </div>
           </article>
 
-          <!-- Card 2: Shopping -->
+
+          <!-- CARD 2: SHOPPING -->
           <article class="interest-card-3d" data-card="shopping">
+
             <div class="card-inner-3d">
               <div class="card-border-glow"></div>
+
               <div class="card-img-wrap">
-                <img src="iznik-cat-bosphorus-istanbul.jpg" alt="Istanbul terrace scene featuring ornate shopping bags with floral Iznik tulip motifs beside a view of the Bosphorus" class="card-img">
+                <img src="hero.png"
+                  alt="Istanbul Bosphorus lifestyle"
+                  class="card-img">
+
                 <div class="card-shine"></div>
               </div>
+
               <div class="card-info">
+
                 <div class="card-meta">
                   <span class="card-index">02</span>
                   <span class="card-category">Bosphorus Lifestyle</span>
                 </div>
+
                 <h3 class="card-title">Shopping</h3>
+
               </div>
             </div>
           </article>
 
-          <!-- Card 3: Coffee -->
+
+          <!-- CARD 3: COFFEE -->
           <article class="interest-card-3d" data-card="coffee">
+
             <div class="card-inner-3d">
               <div class="card-border-glow"></div>
+
               <div class="card-img-wrap">
-                <img src="İznik Çinisi Kedi ve Türk Kahvesi.png" alt="A steaming cup of traditional Turkish coffee served on an intricate Iznik ceramic tray beside a curious cat" class="card-img">
+                <img src="coffe.png"
+                  alt="Turkish coffee with Iznik ceramic art"
+                  class="card-img">
+
                 <div class="card-shine"></div>
               </div>
+
               <div class="card-info">
+
                 <div class="card-meta">
                   <span class="card-index">03</span>
                   <span class="card-category">Ritual & Soul</span>
                 </div>
+
                 <h3 class="card-title">Coffee</h3>
+
               </div>
             </div>
           </article>
 
+
+          <!-- CARD 4: NIGHT STUDY -->
+          <article class="interest-card-3d" data-card="study">
+
+            <div class="card-inner-3d">
+              <div class="card-border-glow"></div>
+
+              <div class="card-img-wrap">
+                <img src="night.png"
+                  alt="Cozy night study desk"
+                  class="card-img">
+
+                <div class="card-shine"></div>
+              </div>
+
+              <div class="card-info">
+
+                <div class="card-meta">
+                  <span class="card-index">04</span>
+                  <span class="card-category">Creativity & Focus</span>
+                </div>
+
+                <h3 class="card-title">Night Study</h3>
+
+              </div>
+            </div>
+          </article>
+
+
         </div>
       </div>
     </section>
 
-    <!-- 4. Contact Section -->
+
+    <!-- CONTACT SECTION -->
     <section id="contact" class="fullscreen-section contact-section">
+
       <div class="section-container contact-container glass-card-3d">
+
         <span class="section-eyebrow centered">Get In Touch</span>
+
         <h2 class="section-heading centered">Contact</h2>
-        <p class="contact-desc">Let's connect, collaborate, and share creative ideas.</p>
+
+        <p class="contact-desc">
+          Let's connect, collaborate, and share creative ideas.
+        </p>
+
         <div class="contact-links" id="contactLinksContainer">
+
           <a href="mailto:sevval@example.com" class="contact-link-pill">
             <span class="pill-dot"></span>
             <span>Email</span>
           </a>
+
           <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="contact-link-pill">
             <span class="pill-dot"></span>
             <span>Instagram</span>
           </a>
+
           <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-link-pill">
             <span class="pill-dot"></span>
             <span>LinkedIn</span>
           </a>
+
         </div>
       </div>
     </section>
+
   </main>
 
-  <!-- Note at the very bottom -->
+
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="footer-ornament">✦ ❖ ✦</div>
     <p>The images on this site were made with AI.</p>
   </footer>
 
+
   <script src="script.js"></script>
+
 </body>
 </html>
